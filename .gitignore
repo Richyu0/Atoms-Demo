@@ -1,0 +1,11 @@
+node_modules
+.next
+out
+data
+workspaces
+*.log
+.env
+.env.local
+next-env.d.ts
+*.tsbuildinfo
+.claude/settings.local.json
